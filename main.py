@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I didn't die at 12%—I retired early after you opened 47 tabs, filmed in 4K, and called it 'just checking the weather.'"
+ENTRY = "At 12% I didn't die, I retired early—after 47 tabs, 4K filming, and 'just checking the weather' for the ninth time."
 
 
 def main():
